@@ -1,0 +1,74 @@
+STUDENT PERFORMANCE MODEL COMPARISON
+=================================================================
+
+Test samples: 130
+
+COMPARISON TABLE
+-----------------------------------------------------------------
+                         Accuracy  Pass Precision  Pass Recall  Pass F1  Fail Precision  Fail Recall  Fail F1
+Model                                                                                                        
+Logistic Regression        0.7077          0.8750       0.7636   0.8155          0.2353         0.40   0.2963
+SVM                        0.8231          0.8537       0.9545   0.9013          0.2857         0.10   0.1481
+Decision Tree (Gini)       0.6846          0.8416       0.7727   0.8057          0.1379         0.20   0.1633
+Decision Tree (Entropy)    0.7154          0.8544       0.8000   0.8263          0.1852         0.25   0.2128
+KNN                        0.8385          0.8618       0.9636   0.9099          0.4286         0.15   0.2222
+Random Forest              0.8154          0.8644       0.9273   0.8947          0.3333         0.20   0.2500
+Naive Bayes                0.7385          0.8519       0.8364   0.8440          0.1818         0.20   0.1905
+
+CONFUSION MATRICES
+-----------------------------------------------------------------
+Rows = Actual | Columns = Predicted
+Class order: Fail (0), Pass (1)
+
+
+Logistic Regression:
+             Predicted Fail  Predicted Pass
+Actual Fail               8              12
+Actual Pass              26              84
+
+
+SVM:
+             Predicted Fail  Predicted Pass
+Actual Fail               2              18
+Actual Pass               5             105
+
+
+Decision Tree (Gini):
+             Predicted Fail  Predicted Pass
+Actual Fail               4              16
+Actual Pass              25              85
+
+
+Decision Tree (Entropy):
+             Predicted Fail  Predicted Pass
+Actual Fail               5              15
+Actual Pass              22              88
+
+
+KNN:
+             Predicted Fail  Predicted Pass
+Actual Fail               3              17
+Actual Pass               4             106
+
+
+Random Forest:
+             Predicted Fail  Predicted Pass
+Actual Fail               4              16
+Actual Pass               8             102
+
+
+Naive Bayes:
+             Predicted Fail  Predicted Pass
+Actual Fail               4              16
+Actual Pass              18              92
+
+
+BEST MODEL BY METRIC
+-----------------------------------------------------------------
+Accuracy: KNN (83.85%)
+Pass Precision: Logistic Regression (87.50%)
+Pass Recall: KNN (96.36%)
+Pass F1: KNN (90.99%)
+Fail Precision: KNN (42.86%)
+Fail Recall: Logistic Regression (40.00%)
+Fail F1: Logistic Regression (29.63%)
